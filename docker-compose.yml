@@ -1,8 +1,8 @@
-# Local Postgres matching production (PostgreSQL 11), pre-loaded with the
+# Local Postgres matching production (PostgreSQL 16), pre-loaded with the
 # DBA's pms schema objects from db/legacy.
 services:
   postgres:
-    image: postgres:11-alpine
+    image: postgres:16-alpine
     environment:
       POSTGRES_USER: pms
       POSTGRES_PASSWORD: pms

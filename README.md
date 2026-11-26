@@ -11,10 +11,10 @@ places, branches, regions and institutions.
 |---|---|
 | Language | Go 1.26 |
 | HTTP | `go-chi/chi` v5 (+ `cors`, `httprate`) |
-| Database | PostgreSQL 11 via `jackc/pgx` v5, migrations with `pressly/goose` v3 |
+| Database | PostgreSQL 16 via `jackc/pgx` v5, migrations with `pressly/goose` v3 |
 | Auth | JWT (`golang-jwt/jwt` v5) access + refresh tokens, `argon2id` passwords |
 | Validation | `go-playground/validator` v10 + Indian rules (mobile, PIN, PAN, GSTIN) |
-| Tests | `testify`, `testcontainers-go` (real Postgres 11 in Docker) |
+| Tests | `testify`, `testcontainers-go` (real Postgres 16 in Docker) |
 
 ## Documentation
 
@@ -31,7 +31,7 @@ Needs Go 1.26+ and Docker.
 ```bash
 cp .env.example .env
 make secrets          # paste the two JWT secrets into .env
-make db-up            # Postgres 11 on :5433, pre-loaded with the DBA's pms objects
+make db-up            # Postgres 16 on :5433, pre-loaded with the DBA's pms objects
 make migrate          # creates pms.sys_tenant / sys_user / sys_refresh_token
 make admin EMAIL=you@example.com NAME="Your Name"   # prompts for a password
 make run              # API on http://localhost:8080
@@ -50,7 +50,7 @@ curl -s -H 'Content-Type: application/json' \
 
 ```bash
 make test-unit   # fast, no Docker
-make test        # unit + end-to-end (spins up Postgres 11 with the DBA's SQL)
+make test        # unit + end-to-end (spins up Postgres 16 with the DBA's SQL)
 ```
 
 ## Project layout

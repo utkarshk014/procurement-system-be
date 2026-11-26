@@ -25,7 +25,7 @@ flowchart TB
     App --> Domain
     RP -. implements .-> Domain
     EX -. implements .-> Domain
-    RP --> PG[(PostgreSQL 11<br/>schema pms)]
+    RP --> PG[(PostgreSQL 16<br/>schema pms)]
 ```
 
 | Layer | Folder | Owns | Must not |

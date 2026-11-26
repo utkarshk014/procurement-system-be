@@ -13,7 +13,7 @@ test:           ## unit + end-to-end tests (e2e needs Docker)
 test-unit:      ## unit tests only
 	go test -short ./...
 
-test-e2e:       ## end-to-end tests against a throwaway Postgres 11
+test-e2e:       ## end-to-end tests against a throwaway Postgres 16
 	go test -run TestEndToEnd -v ./src/delivery/rest/
 
 vet:
@@ -22,7 +22,7 @@ vet:
 lint:           ## needs golangci-lint installed
 	golangci-lint run ./...
 
-db-up:          ## start local Postgres 11 with the DBA's pms objects
+db-up:          ## start local Postgres 16 with the DBA's pms objects
 	docker compose up -d --wait postgres
 
 db-down:

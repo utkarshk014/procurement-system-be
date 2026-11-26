@@ -1,7 +1,7 @@
 # End-to-end flows
 
 Every flow below is exercised by `src/delivery/rest/e2e_test.go` against a real
-PostgreSQL 11 loaded with the DBA's SQL (`db/legacy`).
+PostgreSQL 16 loaded with the DBA's SQL (`db/legacy`).
 
 ## 0. The big picture
 
